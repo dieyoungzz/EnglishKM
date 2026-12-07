@@ -17,6 +17,14 @@ var GER_PRF = "Perfect-герундий (Perfect Active)";
 var GER_PS = "Passive-герундий (Indefinite Passive)";
 var GER_PPS = "Perfect Passive-герундий";
 var NAGC = "Независимый герундиальный оборот (притяж. местоимение/существительное + герундий)";
+// Тема 3.4 — отличие герундия от причастия; раздел 4 — безличные конструкции.
+var VN = "Отглагольное существительное (Verbal noun)";
+var ITF = "Вводное it (формальное подлежащее)";
+var ITI = "Безличная конструкция с it (it is said/pointed out that…)";
+var EMPH = "Усилительно-выделительное it (It is … that…)";
+var THERE = "Оборот There + be (безличная конструкция наличия)";
+var NTHERE = "Независимый оборот с there (There being…)";
+var INDEF = "Местоимение неопределённого / обобщённого лица";
 function n(w, type, func, ru) { return { w: w, type: type, func: func, ru: ru }; }
 
 window.TOPICS = [
@@ -1277,6 +1285,625 @@ window.TOPICS = [
         ru: "Учёные могут измерять силы тяжести в любой точке поверхности Земли благодаря тому, что Ньютон дал им второй закон движения.",
         notes: [
           n("Newton's having provided", NAGC + " с Perfect-герундием", "Обстоятельство причины (почему?)", "благодаря тому, что дал")
+        ]
+      }
+    ]
+  },
+  {
+    id: "3-4",
+    group: "КМ3",
+    title: "Тема 3.4",
+    subtitle: "Отличие герундия от причастия",
+    sentences: [
+      {
+        en: "**Going** into chemical combinations, elements entirely change their properties.",
+        ru: "Вступая в химические соединения, элементы полностью меняют свои свойства.",
+        notes: [
+          n("going", P1A + " (форма -ing с признаками прилагательного)", "Обстоятельство (одновременное действие; подлежащее elements выполняет действие)", "вступая"),
+          n("—", "Как отличить", "Причастие: действие относится к подлежащему elements; перед герундием обычно стоит предлог, существительное в падеже или притяжательное местоимение", "—")
+        ]
+      },
+      {
+        en: "**Solving** the mystery of cosmic acceleration will reveal the destiny of our universe.",
+        ru: "Разгадка тайны космического ускорения раскроет судьбу нашей Вселенной.",
+        notes: [
+          n("solving", GER + " (форма -ing с признаками существительного)", "Подлежащее (герундий может быть подлежащим, причастие — нет)", "разгадка (разгадав)")
+        ]
+      },
+      {
+        en: "A neutron is a particle **having** the same mass as a proton but **carrying** no electric charge.",
+        ru: "Нейтрон — это частица, имеющая ту же массу, что и протон, но не несущая электрического заряда.",
+        notes: [
+          n("having", P1A, POST + " (определение к particle)", "имеющая"),
+          n("carrying", P1A, POST + " (определение к particle)", "не несущая"),
+          n("—", "Как отличить", "Причастия — определения при существительном particle; у герундия определение было бы бы с предлогом (a tool for cutting)", "—")
+        ]
+      },
+      {
+        en: "**Testing** the engine, they found serious defects. **Testing** engines should be carried out on a special stand.",
+        ru: "Испытывая двигатель, они обнаружили серьёзные дефекты. Испытание двигателей следует проводить на специальном стенде.",
+        notes: [
+          n("testing (1)", P1A, "Обстоятельство (к they found)", "испытывая"),
+          n("testing (2)", GER, "Подлежащее (к should be carried out)", "испытание (испытывать)")
+        ]
+      },
+      {
+        en: "**Launching** artificial satellites, we obtain the information about the Sun's radiation, about other planets, etc.",
+        ru: "Запуская искусственные спутники, мы получаем информацию об излучении Солнца, о других планетах и т. д.",
+        notes: [
+          n("launching", P1A, "Обстоятельство (к we obtain)", "запуская")
+        ]
+      },
+      {
+        en: "One of the ways of **producing** tremendous energy is **imitating** on the Earth the process that makes the Sun shine.",
+        ru: "Один из способов получения огромной энергии — имитация на Земле процесса, заставляющего светить Солнце.",
+        notes: [
+          n("producing", GER + " с предлогом of", POST + " (к ways; по-русски — существительное)", "получения"),
+          n("imitating", GER, NOMINAL + " (именная часть сказуемого после is)", "имитация")
+        ]
+      },
+      {
+        en: "The water **boiling** in the vessel changes into steam. The **boiling** point of water can vary slightly depending on its purity.",
+        ru: "Вода, кипящая в сосуде, превращается в пар. Точка кипения воды может слегка меняться в зависимости от её чистоты.",
+        notes: [
+          n("boiling (1)", P1A, POST + " (определение к water)", "кипящая"),
+          n("boiling (2)", VN, PRE + " (часть термина boiling point; нет дополнения и признаков глагола)", "кипения")
+        ]
+      },
+      {
+        en: "Scientists succeeded in **breaking** the nucleus of the atom by **attacking** it with very small particles **flying** with high speed.",
+        ru: "Учёным удалось расщепить ядро атома, бомбардируя его очень мелкими частицами, летящими с большой скоростью.",
+        notes: [
+          n("breaking", GER + " после in", "Предложное дополнение (in чём?)", "расщепить"),
+          n("attacking", GER + " с предлогом by", "Обстоятельство образа действия (как?)", "бомбардируя"),
+          n("flying", P1A, POST + " (к particles)", "летящими")
+        ]
+      },
+      {
+        en: "**Combining** hydrogen with oxygen in the proportion of two atoms of hydrogen and one atom of oxygen, we produce water.",
+        ru: "Соединяя водород с кислородом в пропорции двух атомов водорода и одного атома кислорода, мы получаем воду.",
+        notes: [
+          n("combining", P1A, "Обстоятельство (к we produce)", "соединяя")
+        ]
+      },
+      {
+        en: "**Applying** the method will give the results desired. **Applying** the method, the technologists will get the results desired.",
+        ru: "Применение метода даст желаемые результаты. Применяя метод, технологи получат желаемые результаты.",
+        notes: [
+          n("applying (1)", GER, "Подлежащее (к will give)", "применение"),
+          n("applying (2)", P1A, "Обстоятельство (к will get)", "применяя")
+        ]
+      },
+      {
+        en: "Many substances, after **being rubbed**, behave as amber does. Copper is of great value **being** a good conductor of electricity.",
+        ru: "Многие вещества после того, как их натрут, ведут себя как янтарь. Медь имеет большую ценность, являясь хорошим проводником электричества.",
+        notes: [
+          n("being rubbed", GER_PS + " с предлогом after", "Обстоятельство времени", "после того как их натрут"),
+          n("being (2)", GER + " (пояснительный оборот)", "Обстоятельство причины", "являясь")
+        ]
+      },
+      {
+        en: "**Dividing** a unit of distance by a unit of time we get a unit of speed. **Dividing** a unit of distance by a unit of time gives a unit of speed.",
+        ru: "Деля единицу расстояния на единицу времени, мы получаем единицу скорости. Деление единицы расстояния на единицу времени даёт единицу скорости.",
+        notes: [
+          n("dividing (1)", P1A, "Обстоятельство (к we get)", "деля"),
+          n("dividing (2)", GER, "Подлежащее (к gives)", "деление")
+        ]
+      },
+      {
+        en: "While heavy atoms can be made to release energy by **splitting**, light atoms, such as hydrogen, can yield energy by **being fused** together.",
+        ru: "В то время как тяжёлые атомы можно заставить выделять энергию путём деления, лёгкие атомы, такие как водород, могут выделять энергию при слиянии.",
+        notes: [
+          n("splitting", GER + " после by", "Дополнение (к by — путём чего?)", "деления (путём деления)"),
+          n("being fused", GER_PS + " после by", "Дополнение (к by)", "слияния (при слиянии)")
+        ]
+      },
+      {
+        en: "**Heating** the gas increases the speed of the molecules. Students observed the behavior of liquids **heating** them with regular intervals.",
+        ru: "Нагревание газа увеличивает скорость молекул. Студенты наблюдали поведение жидкостей, нагревая их через равные промежутки времени.",
+        notes: [
+          n("heating (1)", GER, "Подлежащее (к increases)", "нагревание"),
+          n("heating (2)", P1A, "Обстоятельство (к observed)", "нагревая")
+        ]
+      },
+      {
+        en: "The use of **cooling** medium prevents from overheating. **Cooling** the receivers with liquid helium, they attained extraordinarily low temperatures.",
+        ru: "Использование охлаждающей среды предотвращает перегрев. Охлаждая приёмники жидким гелием, они достигли необычайно низких температур.",
+        notes: [
+          n("cooling (1)", VN + " (в термине cooling medium)", PRE + " (охлаждающая среда)", "охлаждающей"),
+          n("cooling (2)", P1A, "Обстоятельство (к they attained)", "охлаждая")
+        ]
+      },
+      {
+        en: "**Splitting** atoms scientists have learned to release much energy. **Splitting** uranium may release neutrons to split more atoms to form a chain reaction.",
+        ru: "Расщепляя атомы, учёные научились выделять много энергии. Деление урана может выделять нейтроны, чтобы расщепить больше атомов и вызвать цепную реакцию.",
+        notes: [
+          n("splitting (1)", P1A, "Обстоятельство (к have learned)", "расщепляя"),
+          n("splitting (2)", GER, "Подлежащее (к may release)", "деление"),
+          n("to split / to form", "Инфинитив цели", "Обстоятельство цели (для чего?)", "чтобы расщепить / и вызвать")
+        ]
+      },
+      {
+        en: "**Having made** the experiment, the researcher recorded the data. Newton was interested in **making** experiments since he was a student at Cambridge.",
+        ru: "Проведя эксперимент, исследователь записал данные. Ньютон интересовался проведением экспериментов с тех пор, как был студентом в Кембридже.",
+        notes: [
+          n("having made", PPA, "Обстоятельство времени (действие раньше сказуемого)", "проведя"),
+          n("making", GER + " после in", "Предложное дополнение (интересовался чем?)", "проведением")
+        ]
+      },
+      {
+        en: "The forces **acting** on an airplane in flight are lift, weight, drag and thrust. By **acting** together, the international community can overcome global warming processes.",
+        ru: "Силы, действующие на самолёт в полёте, — это подъёмная сила, вес, лобовое сопротивление и тяга. Действуя совместно, международное сообщество может преодолеть процессы глобального потепления.",
+        notes: [
+          n("acting (1)", P1A, POST + " (к forces)", "действующие"),
+          n("acting (2)", GER + " с предлогом by", "Обстоятельство образа действия (как?)", "действуя")
+        ]
+      },
+      {
+        en: "**Producing** power is dependent mainly on the fuel and machinery available. **Producing** electricity by means of generators, we turn kinetic energy into electricity.",
+        ru: "Выработка энергии зависит главным образом от имеющегося топлива и оборудования. Вырабатывая электричество с помощью генераторов, мы превращаем кинетическую энергию в электричество.",
+        notes: [
+          n("producing (1)", GER, "Подлежащее (к is dependent)", "выработка"),
+          n("producing (2)", P1A, "Обстоятельство (к we turn)", "вырабатывая")
+        ]
+      },
+      {
+        en: "In electron spectroscopy information is obtained by **analyzing** the energy spectrum of electrons. Students spend a significant amount of time **collecting** and **analyzing** data.",
+        ru: "В электронной спектроскопии информация получается путём анализа энергетического спектра электронов. Студенты тратят значительное количество времени на сбор и анализ данных.",
+        notes: [
+          n("analyzing (1)", GER + " с предлогом by", "Обстоятельство образа действия (как?)", "путём анализа"),
+          n("collecting", GER + " (spend time doing)", "Дополнение (тратят время на что?)", "на сбор"),
+          n("analyzing (2)", GER, "Дополнение (на что?)", "анализ")
+        ]
+      },
+      {
+        en: "The velocities of stars can be determined by **examining** the spectrogram of the light which comes from them. The designer **examining** the new machine works at this plant.",
+        ru: "Скорости звёзд можно определить, исследуя спектрограмму света, который от них исходит. Конструктор, исследующий новую машину, работает на этом заводе.",
+        notes: [
+          n("examining (1)", GER + " с предлогом by", "Обстоятельство образа действия (как?)", "исследуя"),
+          n("examining (2)", P1A, POST + " (к designer)", "исследующий")
+        ]
+      },
+      {
+        en: "Reliability of the construction can be improved by **using** additional elements. **Using** the new methods of investigation, mathematicians obtained quite extraordinary results.",
+        ru: "Надёжность конструкции можно повысить, используя дополнительные элементы. Используя новые методы исследования, математики получили весьма необычные результаты.",
+        notes: [
+          n("using (1)", GER + " с предлогом by", "Обстоятельство образа действия (как?)", "используя"),
+          n("using (2)", P1A, "Обстоятельство (к obtained)", "используя")
+        ]
+      },
+      {
+        en: "**Moving** a north pole of a bar magnet towards a coil induces a counter-clockwise current in it. **Moving** a north pole of a bar magnet towards a coil, we induce a counter-clockwise current in it.",
+        ru: "Перемещение северного полюса полосового магнита к катушке вызывает в ней ток против часовой стрелки. Перемещая северный полюс полосового магнита к катушке, мы вызываем в ней ток против часовой стрелки.",
+        notes: [
+          n("moving (1)", GER, "Подлежащее (к induces)", "перемещение"),
+          n("moving (2)", P1A, "Обстоятельство (к we induce)", "перемещая")
+        ]
+      },
+      {
+        en: "**Using** electricity on a large scale opens up great possibilities in various fields of science and everyday life. Solar batteries **using** the energy of the Sun convert it into electric current **being** the source of electric energy for the equipment on spaceships.",
+        ru: "Использование электричества в больших масштабах открывает большие возможности в различных областях науки и повседневной жизни. Солнечные батареи, использующие энергию Солнца, превращают её в электрический ток, являющийся источником электроэнергии для оборудования на космических кораблях.",
+        notes: [
+          n("using (1)", GER, "Подлежащее (к opens up)", "использование"),
+          n("using (2)", P1A, POST + " (к batteries)", "использующие"),
+          n("being", GER + " (пояснительный оборот)", "Определение (к current; по-русски причастие)", "являющийся")
+        ]
+      },
+      {
+        en: "As on the surface of the Earth, the magnetic field in space can also be used for **determining** directions of flight. **Determining** the power in an electric circuit, we multiply the voltage in «volts» by the current in «amps» and arrive at an answer in «watts».",
+        ru: "Как и на поверхности Земли, магнитное поле в космосе также можно использовать для определения направлений полёта. Определяя мощность в электрической цепи, мы умножаем напряжение в «вольтах» на ток в «амперах» и получаем ответ в «ваттах».",
+        notes: [
+          n("determining (1)", GER + " с предлогом for", "Дополнение (used for what?)", "для определения"),
+          n("determining (2)", P1A, "Обстоятельство (к we multiply)", "определяя")
+        ]
+      }
+    ]
+  },
+  {
+    id: "4-1",
+    group: "КМ3",
+    title: "Тема 4.1",
+    subtitle: "Безличные конструкции со словами there, it",
+    sentences: [
+      {
+        en: "**There is** an excess of electrons at point A.",
+        ru: "В точке А имеется избыток электронов.",
+        notes: [
+          n("there is", THERE, "Вводит новую информацию о наличии (что есть?)", "имеется, есть")
+        ]
+      },
+      {
+        en: "**There were** no accidents at the power plant last year.",
+        ru: "В прошлом году на электростанции не было несчастных случаев.",
+        notes: [
+          n("there were", THERE, "Безличная конструкция наличия (отрицание)", "не было")
+        ]
+      },
+      {
+        en: "Undoubtedly, **there is** a force between a pair of magnets.",
+        ru: "Несомненно, между парой магнитов существует сила.",
+        notes: [
+          n("there is", THERE, "Безличная конструкция наличия", "существует")
+        ]
+      },
+      {
+        en: "**There was** no hope of **their finishing** the experiment on time.",
+        ru: "Не было надежды на то, что они закончат эксперимент вовремя.",
+        notes: [
+          n("there was", THERE, "Безличная конструкция наличия", "не было"),
+          n("their finishing", NAGC, "Дополнение (of + герундиальный оборот)", "на то, что они закончат")
+        ]
+      },
+      {
+        en: "**There were** no materials that attracted or repelled both glass and wax.",
+        ru: "Не было материалов, которые притягивали бы или отталкивали одновременно стекло и воск.",
+        notes: [
+          n("there were", THERE, "Безличная конструкция наличия", "не было")
+        ]
+      },
+      {
+        en: "Like electric charges, **there are** only two types of poles: north and south.",
+        ru: "Как и электрических зарядов, полюсов существует только два типа: северный и южный.",
+        notes: [
+          n("there are", THERE, "Вводит количество (сколько?)", "существует (есть)")
+        ]
+      },
+      {
+        en: "**There being** a small loss of energy **caused** by friction, the object continued its motion.",
+        ru: "Поскольку небольшая часть энергии терялась из-за трения, тело продолжало своё движение.",
+        notes: [
+          n("there being", NTHERE, "Независимый оборот (причина; равноценен there was, но выступает оборотом)", "поскольку терялась (была потеря)"),
+          n("caused", P2, POST + " (к loss)", "вызванная, обусловленная")
+        ]
+      },
+      {
+        en: "**It is** a property of light which is used to explain various phenomena observed in our daily life.",
+        ru: "Это — свойство света, которое используется для объяснения различных явлений, наблюдаемых в нашей повседневной жизни.",
+        notes: [
+          n("it is", ITF, "Формальное подлежащее (на русский не переводится)", "— (это)"),
+          n("used", P2, PASSIVE, "используется"),
+          n("observed", P2, POST + " (к phenomena)", "наблюдаемых")
+        ]
+      },
+      {
+        en: "**It is** the step-up transformer **that** should be used to raise the voltage of alternating-current generators.",
+        ru: "Именно повышающий трансформатор следует использовать для повышения напряжения генераторов переменного тока.",
+        notes: [
+          n("it is … that", EMPH, "Усилительно-выделительная конструкция (выделяет transformer)", "именно … и")
+        ]
+      },
+      {
+        en: "**There are** many different styles of capacitor construction and each construction suits particular purposes.",
+        ru: "Существует много различных типов конструкции конденсаторов, и каждая конструкция подходит для определённых целей.",
+        notes: [
+          n("there are", THERE, "Безличная конструкция наличия", "существует")
+        ]
+      },
+      {
+        en: "**It was pointed out** that projected exhaust emission levels are difficult to establish **as it is** difficult to predict future trends.",
+        ru: "Было отмечено, что прогнозируемые уровни выбросов отработавших газов трудно установить, так как трудно предсказать будущие тенденции.",
+        notes: [
+          n("it was pointed out", ITI, "Безличная конструкция", "было отмечено"),
+          n("projected", P2, PRE + " (к levels)", "прогнозируемые"),
+          n("it is (2)", ITF, "Формальное подлежащее (реальное — инфинитив to predict)", "— (трудно)"),
+          n("to establish", "Инфинитив (сложное подлежащее)", "Реальное подлежащее при are difficult", "трудно установить")
+        ]
+      },
+      {
+        en: "When the parts of the atom are examined, **there can be found** tiny particles with positive and negative electrical charges.",
+        ru: "При рассмотрении частей атома можно обнаружить крошечные частицы с положительным и отрицательным электрическими зарядами.",
+        notes: [
+          n("there can be found", THERE + " (there + модальный глагол + be + причастие)", "Безличная конструкция", "можно обнаружить (находятся)"),
+          n("examined", P2, PASSIVE + " (в придаточном времени)", "рассматриваются")
+        ]
+      },
+      {
+        en: "**It will be appreciated** that different circuits possess some resistance although **it may be** only a small fraction of an ohm.",
+        ru: "Следует учитывать, что различные цепи обладают некоторым сопротивлением, хотя оно может составлять лишь малую долю ома.",
+        notes: [
+          n("it will be appreciated", ITI, "Безличная конструкция (it will be appreciated that — следует учесть, что)", "следует учитывать"),
+          n("it may be", ITF, "Формальное подлежащее (относится к resistance)", "оно может составлять")
+        ]
+      },
+      {
+        en: "**It is** impossible to solve economic problems without **using** the achievements of the scientific and technological revolution.",
+        ru: "Невозможно решить экономические проблемы, не используя достижений научно-технической революции.",
+        notes: [
+          n("it is", ITF, "Формальное подлежащее (реальное подлежащее — инфинитив to solve)", "— (невозможно)"),
+          n("using", GER + " с предлогом without", "Обстоятельство условия (условный оттенок)", "не используя")
+        ]
+      },
+      {
+        en: "Normally, electrons cannot enter a conductor unless **there is** a path for an equal amount of electrons ready to leave this path.",
+        ru: "Как правило, электроны не могут войти в проводник, если нет пути для такого же количества электронов, готовых покинуть этот проводник.",
+        notes: [
+          n("there is", THERE + " (в придаточном условия unless)", "Безличная конструкция наличия", "есть (если нет)"),
+          n("ready", "Прилагательное + инфинитив", POST + " (к electrons)", "готовых")
+        ]
+      },
+      {
+        en: "**It is** the basic research in the physics of the atomic nucleus and elementary particles **that** made possible to create a nuclear reactor.",
+        ru: "Именно фундаментальные исследования в области физики атомного ядра и элементарных частиц сделали возможным создание ядерного реактора.",
+        notes: [
+          n("it is … that", EMPH, "Усилительно-выделительная конструкция (выделяет research)", "именно … и")
+        ]
+      },
+      {
+        en: "**It is** important **that** the tunnel cross section should provide sufficient space for necessary traffic installations and technical equipment.",
+        ru: "Важно, чтобы поперечное сечение тоннеля обеспечивало достаточное пространство для необходимых транспортных установок и технического оборудования.",
+        notes: [
+          n("it is", ITF, "Формальное подлежащее (it is important that — важно, чтобы)", "— (важно)")
+        ]
+      },
+      {
+        en: "**It is** obvious **that** provided the magnetic field is produced by a coil of several turns, its intensity is much greater than if only one turn were used.",
+        ru: "Очевидно, что если магнитное поле создаётся катушкой с несколькими витками, его напряжённость намного больше, чем если бы использовался только один виток.",
+        notes: [
+          n("it is", ITF, "Формальное подлежащее (it is obvious that — очевидно, что)", "— (очевидно)"),
+          n("produced", P2, PASSIVE + " (в придаточном provided)", "создаётся")
+        ]
+      },
+      {
+        en: "If a short circuit occurred, **it is** obvious **that** the circuit concerned should be automatically switched off and repaired as soon as possible.",
+        ru: "Если произошло короткое замыкание, очевидно, что соответствующую цепь следует автоматически отключить и как можно скорее отремонтировать.",
+        notes: [
+          n("it is", ITF, "Формальное подлежащее (очевидно, что)", "— (очевидно)"),
+          n("concerned", P2, POST + " (к circuit)", "соответствующую, рассматриваемую"),
+          n("switched off / repaired", P2, PASSIVE + " (после should be)", "отключить / отремонтировать")
+        ]
+      },
+      {
+        en: "**It may be** desirable to limit **operating** current densities to the levels at which the winding could act to limit magnetic to kinetic energy conversion.",
+        ru: "Может быть желательно ограничить рабочие плотности тока до уровней, при которых обмотка могла бы действовать, ограничивая преобразование магнитной энергии в кинетическую.",
+        notes: [
+          n("it may be", ITF, "Формальное подлежащее (реальное подлежащее — инфинитив to limit)", "может быть (желательно)"),
+          n("operating", VN + " (в термине operating current densities — рабочие плотности тока)", PRE, "рабочие")
+        ]
+      },
+      {
+        en: "**It is** impossible for the molecules in one layer to vibrate without **causing** the molecules in the neighboring layers to get into the state of vibration.",
+        ru: "Невозможно, чтобы молекулы одного слоя колебались, не заставляя молекулы соседних слоёв переходить в состояние колебания.",
+        notes: [
+          n("it is", ITF, "Формальное подлежащее (реальное подлежащее — for the molecules… to vibrate)", "— (невозможно)"),
+          n("causing", GER + " с предлогом without", "Обстоятельство условия (условный оттенок)", "не заставляя")
+        ]
+      },
+      {
+        en: "**It is** clear **that** thermal and kinetic energy stored in the oceans represents a considerable opportunity for **producing** energy, particularly in near-shore areas.",
+        ru: "Ясно, что тепловая и кинетическая энергия, запасённая в океанах, представляет собой значительную возможность для получения энергии, особенно в прибрежных районах.",
+        notes: [
+          n("it is", ITF, "Формальное подлежащее (ясно, что)", "— (ясно)"),
+          n("stored", P2, POST + " (к energy)", "запасённая"),
+          n("producing", GER + " с предлогом for", "Дополнение (к opportunity; для чего?)", "для получения")
+        ]
+      },
+      {
+        en: "**It was reported that** the astronomical objective of the mission was to study the physics and chemistry of interstellar space by **searching** for water and oxygen molecules.",
+        ru: "Сообщалось, что астрономическая цель миссии состояла в изучении физики и химии межзвёздного пространства путём поиска молекул воды и кислорода.",
+        notes: [
+          n("it was reported", ITI, "Безличная конструкция", "сообщалось"),
+          n("searching", GER + " с предлогом by", "Обстоятельство образа действия (как?)", "путём поиска")
+        ]
+      },
+      {
+        en: "**It was** in 1698 **when** Thomas Savery, an engineer and inventor, patented a machine (in fact, the first steam engine) that could effectively draw water from flooded mines **using** steam pressure.",
+        ru: "Именно в 1698 году Томас Сэвери, инженер и изобретатель, запатентовал машину (фактически первый паровой двигатель), которая могла эффективно откачивать воду из затопленных шахт, используя давление пара.",
+        notes: [
+          n("it was … when", EMPH, "Усилительно-выделительная конструкция (выделяет время)", "именно в … и"),
+          n("using", P1A, "Обстоятельство (к could draw)", "используя")
+        ]
+      },
+      {
+        en: "**It is expected** that these batteries will be used in systems that have to operate on weak signals, in particular, in super-long-distance space communications and minute cybernetic instruments.",
+        ru: "Ожидается, что эти батареи будут использоваться в системах, которые должны работать со слабыми сигналами, в частности, в сверхдальней космической связи и миниатюрных кибернетических приборах.",
+        notes: [
+          n("it is expected", ITI, "Безличная конструкция", "ожидается")
+        ]
+      }
+    ]
+  },
+  {
+    id: "4-2",
+    group: "КМ3",
+    title: "Тема 4.2",
+    subtitle: "Конструкции с местоимениями one, we, you, they",
+    sentences: [
+      {
+        en: "To understand this evolution, **one** must understand its origin.",
+        ru: "Чтобы понять эту эволюцию, нужно понять её происхождение.",
+        notes: [
+          n("one", INDEF + " (one = неопределённое лицо: человек вообще)", "Подлежащее (на русский не переводится)", "— (нужно)")
+        ]
+      },
+      {
+        en: "**They** always say that **you** can only compare what is comparable.",
+        ru: "Как всегда говорят: сравнивать можно только то, что сравнимо.",
+        notes: [
+          n("they", INDEF + " (they = люди, говорящие вообще)", "Подлежащее (неопределённо-личное)", "— (говорят)"),
+          n("you", INDEF + " (you = любой человек)", "Подлежащее (обобщённое)", "можно (сравнивать)")
+        ]
+      },
+      {
+        en: "**We** know that the electric motor drives machinery and various appliances.",
+        ru: "Известно, что электродвигатель приводит в движение машины и различные приборы.",
+        notes: [
+          n("we", INDEF + " (we = мы / люди вообще)", "Подлежащее (неопределённо-личное)", "— (известно)")
+        ]
+      },
+      {
+        en: "In **considering** this point, **we** must refer to the recent works by Russian scientists.",
+        ru: "Рассматривая этот вопрос, мы должны сослаться на недавние работы русских учёных.",
+        notes: [
+          n("considering", GER + " с предлогом in", "Обстоятельство (к we must refer)", "рассматривая"),
+          n("we", INDEF + " (we = конкретное мы)", "Подлежащее", "мы")
+        ]
+      },
+      {
+        en: "**You** know that the strength of the current depends on the resistance of the circuit.",
+        ru: "Известно, что сила тока зависит от сопротивления цепи.",
+        notes: [
+          n("you", INDEF + " (you know — известно)", "Подлежащее (неопределённо-личное)", "— (известно)")
+        ]
+      },
+      {
+        en: "**We** know of the three-phase induction motor successfully **being used** in industry.",
+        ru: "Нам известно, что трёхфазный индукционный двигатель успешно используется в промышленности.",
+        notes: [
+          n("we", INDEF, "Подлежащее (нам известно)", "нам"),
+          n("being used", GER_PS + " (оборот после know of)", "Дополнение (что используется)", "что используется")
+        ]
+      },
+      {
+        en: "**One** should distinguish between an electromotive force and a potential difference.",
+        ru: "Следует различать электродвижущую силу и разность потенциалов.",
+        notes: [
+          n("one", INDEF + " (one should — следует)", "Подлежащее (не переводится)", "следует")
+        ]
+      },
+      {
+        en: "Due to friction **we** always get less useful work out of a machine than we put into it.",
+        ru: "Из-за трения мы всегда получаем из машины меньше полезной работы, чем в неё вложили.",
+        notes: [
+          n("we", INDEF + " (we = любой человек)", "Подлежащее (неопределённо-личное)", "мы (человек)")
+        ]
+      },
+      {
+        en: "**You** know that the basic assumptions of this theory have been seriously called in question.",
+        ru: "Известно, что основные допущения этой теории были серьёзно поставлены под сомнение.",
+        notes: [
+          n("you", INDEF, "Подлежащее (неопределённо-личное)", "— (известно)"),
+          n("called in question", P2, PASSIVE + " (have been called in question — поставлены под сомнение)", "поставлены под сомнение")
+        ]
+      },
+      {
+        en: "To avoid possible accidents **caused** by short circuits, **they** provide special protections.",
+        ru: "Чтобы избежать возможных аварий, вызванных короткими замыканиями, предусматривают специальные защиты.",
+        notes: [
+          n("caused", P2, POST + " (к accidents)", "вызванных"),
+          n("they", INDEF + " (they = люди, изготовители)", "Подлежащее (неопределённо-личное)", "— (предусматривают)")
+        ]
+      },
+      {
+        en: "If **we** increase the voltage, **one** can be sure that **overheating** the wires will be unavoidable.",
+        ru: "Если мы увеличим напряжение, можно быть уверенным, что перегрев проводов будет неизбежен.",
+        notes: [
+          n("we", INDEF, "Подлежащее", "мы"),
+          n("one", INDEF + " (one can be sure — можно быть уверенным)", "Подлежащее", "можно"),
+          n("overheating", GER, "Подлежащее (к will be unavoidable)", "перегрев")
+        ]
+      },
+      {
+        en: "**One** has to be very careful while **solving** complex problems of **designing** electrical installations.",
+        ru: "Нужно быть очень внимательным при решении сложных задач проектирования электроустановок.",
+        notes: [
+          n("one", INDEF + " (one has to — нужно)", "Подлежащее", "нужно"),
+          n("solving", GER + " с while", "Обстоятельство времени (при чём?)", "при решении"),
+          n("designing", GER + " после of", POST + " (к problems; по-русски — существительное)", "проектирования")
+        ]
+      },
+      {
+        en: "**We** know that air and water **pollution** by industry is now reaching tremendous proportions.",
+        ru: "Нам известно, что загрязнение воздуха и воды промышленностью сейчас достигает огромных масштабов.",
+        notes: [
+          n("we", INDEF, "Подлежащее (нам известно)", "нам"),
+          n("pollution", VN + " (имеет предлог by — признак существительного)", "Подлежащее (в придаточном)", "загрязнение")
+        ]
+      },
+      {
+        en: "**You** know that an alternating current is continually changing by **rising**, **falling**, and **changing** direction.",
+        ru: "Известно, что переменный ток непрерывно изменяется, возрастая, убывая и меняя направление.",
+        notes: [
+          n("you", INDEF, "Подлежащее (неопределённо-личное)", "— (известно)"),
+          n("rising / falling / changing", GER + " с предлогом by", "Обстоятельство образа действия (как?)", "возрастая / убывая / меняя")
+        ]
+      },
+      {
+        en: "**We** know that all material substances are regarded to be constructed from 104 different kinds of atoms.",
+        ru: "Известно, что все вещества считаются состоящими из 104 различных видов атомов.",
+        notes: [
+          n("we", INDEF, "Подлежащее (неопределённо-личное)", "— (известно)"),
+          n("regarded", P2, PASSIVE + " (are regarded — считаются)", "считаются")
+        ]
+      },
+      {
+        en: "In the experiment **you** should take into account the main variables such as heat, pressure, and specific weight.",
+        ru: "В эксперименте следует учитывать основные переменные, такие как тепло, давление и удельный вес.",
+        notes: [
+          n("you", INDEF + " (you should — следует)", "Подлежащее (неопределённо-личное)", "следует")
+        ]
+      },
+      {
+        en: "By **reducing** tool **deterioration**, **they** prolong tool life and sometimes greatly improve operational efficiency.",
+        ru: "Уменьшая износ инструмента, они продлевают срок его службы и иногда значительно повышают эксплуатационную эффективность.",
+        notes: [
+          n("reducing", GER + " с предлогом by", "Обстоятельство образа действия (как?)", "уменьшая"),
+          n("deterioration", VN, "Дополнение (к reducing — что?)", "износ"),
+          n("they", INDEF + " (they = производители, люди)", "Подлежащее", "они")
+        ]
+      },
+      {
+        en: "To utilize the **generated** energy, **you** need the machine that will reconvert electrical energy back into mechanical one.",
+        ru: "Чтобы использовать выработанную энергию, нужна машина, которая преобразует электрическую энергию обратно в механическую.",
+        notes: [
+          n("generated", P2, PRE + " (к energy)", "выработанную"),
+          n("you", INDEF + " (you need — нужна)", "Подлежащее", "нужна")
+        ]
+      },
+      {
+        en: "**One** must also know that the study of environmental problems with the help of satellites is becoming international.",
+        ru: "Следует также знать, что изучение экологических проблем с помощью спутников становится международным.",
+        notes: [
+          n("one", INDEF + " (one must — следует)", "Подлежащее", "следует")
+        ]
+      },
+      {
+        en: "**We** know that climate **change** is a long-term problem for humanity which needs to be addressed with some urgency.",
+        ru: "Нам известно, что изменение климата — долгосрочная проблема для человечества, которую необходимо решать с некоторой срочностью.",
+        notes: [
+          n("we", INDEF, "Подлежащее (нам известно)", "нам"),
+          n("change", VN + " (в термине climate change)", "Определение (часть подлежащего)", "изменение"),
+          n("addressed", P2, PASSIVE + " (needs to be addressed — которую нужно решать)", "решать")
+        ]
+      },
+      {
+        en: "**We** must remember that the less resistance **there is** in the circuit, the greater the amount of current **carried** through it.",
+        ru: "Мы должны помнить, что чем меньше сопротивление в цепи, тем большее количество тока через неё проходит.",
+        notes: [
+          n("we", INDEF, "Подлежащее", "мы"),
+          n("there is", THERE + " (в сравнительной конструкции the … the)", "Наличие", "есть (чем меньше…, тем…)"),
+          n("carried", P2, POST + " (к current)", "проходящего")
+        ]
+      },
+      {
+        en: "However, **we** know that renewable sources of energy together are vital for sustainable development in all industries.",
+        ru: "Однако нам известно, что возобновляемые источники энергии вместе жизненно важны для устойчивого развития во всех отраслях.",
+        notes: [
+          n("we", INDEF, "Подлежащее (нам известно)", "нам")
+        ]
+      },
+      {
+        en: "**We** know that our scientific knowledge and technological advancement make **it** possible to affect global warming in order to reduce it.",
+        ru: "Нам известно, что наши научные знания и технологический прогресс делают возможным воздействовать на глобальное потепление, чтобы уменьшить его.",
+        notes: [
+          n("we", INDEF, "Подлежащее (нам известно)", "нам"),
+          n("it", ITF + " (формальное дополнение make it possible to do)", "Формальное дополнение (реальное — инфинитив to affect)", "— (делают возможным)")
+        ]
+      },
+      {
+        en: "**One** may notice those differences between substances **derived** from organic compounds and those **derived** from inorganic compounds.",
+        ru: "Можно заметить различия между веществами, полученными из органических соединений, и веществами, полученными из неорганических соединений.",
+        notes: [
+          n("one", INDEF + " (one may notice — можно заметить)", "Подлежащее", "можно"),
+          n("derived", P2, POST + " (к substances)", "полученными")
+        ]
+      },
+      {
+        en: "**One** knows that electrons flow to the cathode because of **its having lost** electrons and **being** less negative than the negative side of the battery.",
+        ru: "Известно, что электроны текут к катоду, потому что он потерял электроны и является менее отрицательным, чем отрицательный полюс батареи.",
+        notes: [
+          n("one", INDEF, "Подлежащее (неопределённо-личное)", "— (известно)"),
+          n("its having lost", NAGC + " с Perfect-герундием", "Обстоятельство причины (с предлогом because of)", "потому что он потерял"),
+          n("being", NAGC + " (второй член того же оборота)", "Обстоятельство причины", "и является")
         ]
       }
     ]
