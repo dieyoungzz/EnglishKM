@@ -48,7 +48,8 @@
     makeAll("all-km2", "Все слова КМ2", "Units 4–6 вместе", "КМ2"),
     makeAll("all-km3", "Все слова КМ3", "Units 7–9 и устойчивые выражения вместе", "КМ3"),
     makeSent("sent-km2", "Тест по предложениям КМ2", "Темы 2.1–2.4", "КМ2"),
-    makeSent("sent-km3", "Тест по предложениям КМ3", "Темы 3.1–4.3", "КМ3")
+    makeSent("sent-km3", "Тест по предложениям КМ3", "Темы 3.1–3.3 и 4.3", "КМ3"),
+    makeSent("sent-km4", "Тест по предложениям КМ4", "Темы 3.4 и 4.1–4.2", "КМ4")
   ];
   function findSet(id) {
     for (var i = 0; i < TESTS.length; i++) if (TESTS[i].id === id) return TESTS[i];
