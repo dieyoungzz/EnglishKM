@@ -1291,7 +1291,7 @@ window.TOPICS = [
   },
   {
     id: "3-4",
-    group: "КМ3",
+    group: "КМ4",
     title: "Тема 3.4",
     subtitle: "Отличие герундия от причастия",
     sentences: [
@@ -1501,7 +1501,7 @@ window.TOPICS = [
   },
   {
     id: "4-1",
-    group: "КМ3",
+    group: "КМ4",
     title: "Тема 4.1",
     subtitle: "Безличные конструкции со словами there, it",
     sentences: [
@@ -1704,7 +1704,7 @@ window.TOPICS = [
   },
   {
     id: "4-2",
-    group: "КМ3",
+    group: "КМ4",
     title: "Тема 4.2",
     subtitle: "Конструкции с местоимениями one, we, you, they",
     sentences: [
