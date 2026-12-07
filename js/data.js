@@ -1,6 +1,6 @@
 // Словарь, переписанный с методички. Поля: term, pos, ipa, ru, ex (пример).
 // extra: true отмечает слова из дополнительного глоссария в конце набора.
-// group: раздел на главной (КМ2 — Units 4–6, КМ3 — Units 7–9 и устойчивые выражения).
+// group: раздел на главной (КМ2 — Units 4–6, КМ3 — Units 7–9 и устойчивые выражения, КМ4 — Units 10–11).
 window.SETS = [
   {
     id: "set1",
@@ -220,6 +220,56 @@ window.SETS = [
       { term: "Instead of …", ru: "Вместо того чтобы …", ex: "Instead of cooling the substance, we heated it." },
       { term: "In addition to …", ru: "В дополнение к, вдобавок к …", ex: "In addition to its high conductivity, copper is easily workable." },
       { term: "Notwithstanding …", ru: "Несмотря на, вопреки …", ex: "Notwithstanding the heat, the instrument worked accurately." }
+    ]
+  },
+  {
+    id: "set8",
+    group: "КМ4",
+    title: "Слова Unit 10",
+    subtitle: "renewable, regenerate, exhaustible…",
+    cards: [
+      { term: "Renewable", pos: "adj.", ru: "Возобновляемый", ex: "The future roles of hydropower and other renewable forms of energy ought to be studied." },
+      { term: "Regenerate", pos: "v.", ru: "Воспроизводить", ex: "This highly efficient technique enables communities to regenerate even badly degraded soil." },
+      { term: "Exhaustible", pos: "adj.", ru: "Небезграничный; исчерпаемый", ex: "The supply of energy depends, to a large extent, on systems that are unsustainable owing to the depletion of exhaustible fossil-fuel resources." },
+      { term: "Biomass", pos: "n.", ru: "Биомасса", ex: "Biomass absorbs carbon dioxide from the atmosphere." },
+      { term: "Heating", pos: "n.", ru: "Подогрев", ex: "This room has underfloor heating." },
+      { term: "Cooling", pos: "n.", ru: "Охлаждение", ex: "All engines were switched to an all-electric cooling system to reduce power loss and fuel consumption." },
+      { term: "Fossil fuel", ru: "Ископаемое топливо", ex: "Fossil fuel technology has advanced more quickly than renewables technology." },
+      { term: "Petroleum", pos: "n.", ru: "Бензин", ex: "Extraction, refining and burning of petroleum fuels all release large quantities of greenhouse gases, so petroleum is one of the major contributors to climate change." },
+      { term: "Carbon dioxide", ru: "Двуокись углерода", ex: "As the source of available carbon in the carbon cycle, atmospheric carbon dioxide is the primary carbon source for life on earth." },
+      { term: "Emission", pos: "n.", ru: "Выпуск; выделение (тепла, света, запаха)", ex: "Passenger transport still generates a significant part of total greenhouse gas emission so we need to think about more sustainable transport systems." },
+      { term: "Contribution", pos: "n.", ru: "Вклад", ex: "This invention made a major contribution to road safety." },
+      { term: "Access", pos: "n.", ru: "Доступ", ex: "The system has been designed to give the user quick and easy access to the required information." },
+      { term: "Surface", pos: "n.", ru: "Поверхность", ex: "Adsorption involves the transfer of a component onto a solid surface." },
+      { term: "Turbine", pos: "n.", ru: "Турбина", ex: "A one-megawatt turbine can produce enough electricity annually to meet the needs of 700 households." },
+      { term: "Dam", pos: "n.", ru: "Дамба; плотина", ex: "A dam is a barrier that stops or restricts the flow of surface water or underground streams." },
+      { term: "Operate", pos: "v.", ru: "Действовать; работать; управлять", ex: "How do you operate the remote control unit?" },
+      { term: "Tidal power plant", ru: "Приливная электростанция", ex: "The world's first large-scale tidal power plant was in France, which became operational in 1966." },
+      { term: "Photovoltaic system", ru: "Фотоэлектрическая система", ex: "A photovoltaic system consists of an arrangement of several components, including solar panels to absorb and convert sunlight into electricity." },
+      { term: "Collector", pos: "n.", ru: "Анод (фотоэлемента); коллектор (для солнечных установок); коллектор (транзистора или СВЧ-прибора)", ex: "The electrons diffuse through the base from the region of high concentration near the emitter toward the region of low concentration near the collector." },
+      { term: "Remote area", ru: "Удалённая область", ex: "More satellites are needed to provide telephone coverage in remote areas." }
+    ]
+  },
+  {
+    id: "set9",
+    group: "КМ4",
+    title: "Слова Unit 11",
+    subtitle: "solar electric cell, convert, absorption…",
+    cards: [
+      { term: "Solar electric cell", ru: "Солнечная электрическая батарея", ex: "A solar cell, or photovoltaic cell, is an electrical device that converts the energy of light directly into electricity by the photovoltaic effect." },
+      { term: "Convert", pos: "v.", ru: "Преобразовывать", ex: "Hydraulic pumps convert mechanical energy into hydraulic energy or vice versa." },
+      { term: "Absorption", pos: "n.", ru: "Поглощение; абсорбция", ex: "Radiation absorption efficiency depends on the orientation of the molecules in the structures." },
+      { term: "Ionization", pos: "n.", ru: "Ионизация", ex: "Widespread ionization occurs readily in the earth's upper atmosphere." },
+      { term: "Crystal", pos: "n.", ru: "Кристалл", ex: "Silicon crystals grown in a laboratory convert light into electrical energy." },
+      { term: "Negative charge, positive charge", ru: "Отрицательный заряд, положительный заряд", ex: "An electric current is a flow of electric charges, and for that to happen, you need an imbalance between positive and negative charges." },
+      { term: "State", pos: "n.", ru: "Состояние", ex: "The selection of an ionization source depends on the substance state before ionization." },
+      { term: "Hole", pos: "n.", ru: "Эд. дырка", ex: "The electron-hole pair is the fundamental unit of generation and recombination in inorganic semiconductors." },
+      { term: "Photon", pos: "n.", ru: "Фотон", ex: "The modern photon concept originated during the first two decades of the 20th century with the work of Albert Einstein." },
+      { term: "Lattice", pos: "n.", ru: "Решётка", ex: "A crystal is made up of a periodic arrangement of one or more atoms at each lattice point." },
+      { term: "Pole", pos: "n.", ru: "Полюс", ex: "Most weather satellites are stationed over the equator or travel over the poles." },
+      { term: "External circuit", ru: "Внешний контур", ex: "This potential difference can drive an electric current if an external circuit is attached to the terminals." },
+      { term: "Conductivity", pos: "n.", ru: "Проводимость", ex: "Copper has a high conductivity." },
+      { term: "Open circuit", ru: "Обрыв в цепи (холостой ход)", ex: "Open-circuit voltage is the difference of electrical potential between two terminals of a device when disconnected from any circuit." }
     ]
   }
 ];
